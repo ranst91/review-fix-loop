@@ -28,7 +28,6 @@ Before doing anything, scan the available skills list in the system-reminder.
 **Required from superpowers**
 (install: https://github.com/obra/superpowers)
 - `superpowers:receiving-code-review`
-- `superpowers:writing-plans`
 - `superpowers:executing-plans`
 - `superpowers:verification-before-completion`
 
@@ -114,9 +113,8 @@ Post to PR if one exists.
 
 **Fix cycle (in order, no skipping):**
 1. `superpowers:receiving-code-review` — interpret findings correctly before touching code
-2. `superpowers:writing-plans` — plan fixes in-context only, no plan files or documents
-3. `superpowers:executing-plans` — implement with atomic commits
-4. `superpowers:verification-before-completion` — confirm fixes landed before next round
+2. `superpowers:executing-plans` — implement with atomic commits
+3. `superpowers:verification-before-completion` — confirm fixes landed before next round
 
 Loop back to review.
 
